@@ -1,0 +1,21 @@
+{
+ "model": "vit",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "global_ml_mean": 0.6275982359210004,
+ "global_ml_min": 0.6185496409032232,
+ "global_ml_max": 0.6353231609328517,
+ "global_thr": 0.5544621126912128,
+ "global_diff_ci": [
+  -0.012296948640772956,
+  0.1636726334977971
+ ],
+ "pass_mark_ml": 0.5020785887368003,
+ "pass_mark_thr": 0.44356969015297026,
+ "countries_ml_worse": 4,
+ "countries_ml_worse_sig": 1,
+ "countries_ml_better_sig": 1
+}

@@ -1,0 +1,10 @@
+{
+ "n_images": 40,
+ "unet_params": 488561,
+ "vit_params": 22130273,
+ "otsu_cpu_s_per_image": 0.002258335074999995,
+ "unet_cpu_s_per_image": 0.31648932990000006,
+ "vit_cpu_s_per_image": 0.7145585966250001,
+ "ratio_unet_to_otsu": 140.142768627902,
+ "ratio_vit_to_otsu": 316.4094666620726
+}

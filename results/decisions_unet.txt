@@ -1,0 +1,12 @@
+  country    ml   thr                     decision
+  Nigeria 0.878 0.852                    Use U-Net
+Sri-Lanka 0.871 0.836                    Use U-Net
+   Mekong 0.852 0.750                    Use U-Net
+    Spain 0.726 0.621                    Use U-Net
+    India 0.709 0.704                    Use U-Net
+ Paraguay 0.589 0.378                    Use U-Net
+      USA 0.539 0.482                    Use U-Net
+    Ghana 0.515 0.492    Use U-Net; low confidence
+  Somalia 0.452 0.367    Use U-Net; low confidence
+ Pakistan 0.188 0.181    Use U-Net; low confidence
+  Bolivia 0.618 0.718 Thresholding; collect labels

@@ -1,0 +1,7 @@
+data/
+vit_weights/
+out/
+*.pt
+__pycache__/
+*.pyc
+.DS_Store

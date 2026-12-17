@@ -1,0 +1,12 @@
+  country    ml   thr                     decision
+  Nigeria 0.873 0.852            Keep thresholding
+   Mekong 0.786 0.750            Keep thresholding
+Sri-Lanka 0.760 0.836            Keep thresholding
+    Spain 0.681 0.621            Keep thresholding
+    India 0.641 0.704            Keep thresholding
+ Paraguay 0.568 0.378 Thresholding; low confidence
+    Ghana 0.566 0.492                      Use ViT
+      USA 0.502 0.482            Keep thresholding
+  Somalia 0.473 0.367 Thresholding; low confidence
+ Pakistan 0.121 0.181 Thresholding; low confidence
+  Bolivia 0.559 0.718 Thresholding; collect labels

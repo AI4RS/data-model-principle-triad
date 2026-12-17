@@ -1,0 +1,23 @@
+{
+ "model": "unet",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "global_ml_mean": 0.6580057933725584,
+ "global_ml_min": 0.6459672093547456,
+ "global_ml_max": 0.6646787028837523,
+ "global_thr": 0.5544621126912128,
+ "global_diff_ci": [
+  0.04160419775125256,
+  0.16847565930021105
+ ],
+ "pass_mark_ml": 0.5264046346980468,
+ "pass_mark_thr": 0.44356969015297026,
+ "countries_ml_worse": 1,
+ "countries_ml_worse_sig": 1,
+ "countries_ml_better_sig": 4
+}

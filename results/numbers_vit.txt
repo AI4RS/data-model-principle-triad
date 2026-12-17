@@ -1,0 +1,26 @@
+seeds [0, 1, 2] global ML 0.628 (seed range 0.619-0.635) thr 0.554 diff CI [-0.012, 0.164] pass mark 0.502 thr pass mark 0.444
+  country  chips    ml  ml_lo  ml_hi   thr  diff_lo  diff_hi  ml_confident  coverage                     decision
+  Bolivia     15 0.559  0.288  0.738 0.718   -0.336   -0.036         0.597     0.956 Thresholding; collect labels
+    Ghana     10 0.566  0.162  0.624 0.492    0.023    0.182         0.576     0.992                      Use ViT
+    India     14 0.641  0.360  0.792 0.704   -0.213    0.017         0.672     0.971            Keep thresholding
+   Mekong      6 0.786  0.094  0.851 0.750   -0.107    0.099         0.824     0.982            Keep thresholding
+  Nigeria      4 0.873  0.000  0.900 0.852   -0.017    0.033         0.889     0.992            Keep thresholding
+ Pakistan      6 0.121  0.068  0.375 0.181   -0.232    0.276         0.075     0.967 Thresholding; low confidence
+ Paraguay     13 0.568  0.378  0.721 0.378   -0.020    0.384         0.622     0.980 Thresholding; low confidence
+  Somalia      6 0.473  0.150  0.616 0.367   -0.109    0.317         0.495     0.976 Thresholding; low confidence
+    Spain      6 0.681  0.426  0.777 0.621   -0.010    0.119         0.733     0.943            Keep thresholding
+Sri-Lanka      9 0.760  0.192  0.922 0.836   -0.147    0.039         0.827     0.957            Keep thresholding
+      USA     14 0.502  0.271  0.742 0.482   -0.048    0.152         0.534     0.991            Keep thresholding
+below pass mark: ['Pakistan', 'Somalia'] | CI entirely below: ['Pakistan']
+thr below its pass mark: ['Pakistan', 'Paraguay', 'Somalia']
+clearly better: ['Ghana'] | clearly worse: ['Bolivia']
+confident pixels worse: ['Pakistan'] | coverage range 0.94-0.99
+seed 0 10 test regions model everywhere 0.629 thr everywhere 0.554 decisions 0.558
+seed 0 with Bolivia model everywhere 0.614 thr everywhere 0.577 decisions 0.581
+seed 1 10 test regions model everywhere 0.619 thr everywhere 0.554 decisions 0.558
+seed 1 with Bolivia model everywhere 0.613 thr everywhere 0.577 decisions 0.580
+seed 2 10 test regions model everywhere 0.635 thr everywhere 0.554 decisions 0.559
+seed 2 with Bolivia model everywhere 0.625 thr everywhere 0.577 decisions 0.581
+MEAN over runs, 10 test regions model everywhere 0.628 thr everywhere 0.554 decisions 0.558
+MEAN over runs, with Bolivia model everywhere 0.617 thr everywhere 0.577 decisions 0.581
+range flag: 5 of 103 images flagged, Bolivia flagged 0; IoU flagged 0.830 vs rest 0.553 (all seeds pooled)

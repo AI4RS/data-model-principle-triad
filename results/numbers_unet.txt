@@ -1,0 +1,31 @@
+seeds [0, 1, 2, 3, 4] global ML 0.658 (seed range 0.646-0.665) thr 0.554 diff CI [0.042, 0.168] pass mark 0.526 thr pass mark 0.444
+  country  chips    ml  ml_lo  ml_hi   thr  diff_lo  diff_hi  ml_confident  coverage                     decision
+  Bolivia     15 0.618  0.418  0.738 0.718   -0.195   -0.023         0.637     0.968 Thresholding; collect labels
+    Ghana     10 0.515  0.122  0.603 0.492    0.008    0.071         0.517     0.994    Use U-Net; low confidence
+    India     14 0.709  0.534  0.809 0.704   -0.034    0.043         0.735     0.975                    Use U-Net
+   Mekong      6 0.852  0.125  0.898 0.750    0.010    0.155         0.883     0.986                    Use U-Net
+  Nigeria      4 0.878  0.091  0.919 0.852   -0.007    0.075         0.905     0.986                    Use U-Net
+ Pakistan      6 0.188  0.058  0.294 0.181   -0.134    0.196         0.184     0.917    Use U-Net; low confidence
+ Paraguay     13 0.589  0.372  0.755 0.378    0.046    0.311         0.667     0.978                    Use U-Net
+  Somalia      6 0.452  0.249  0.563 0.367   -0.078    0.389         0.459     0.980    Use U-Net; low confidence
+    Spain      6 0.726  0.483  0.820 0.621    0.015    0.176         0.779     0.950                    Use U-Net
+Sri-Lanka      9 0.871  0.191  0.960 0.836   -0.002    0.104         0.903     0.980                    Use U-Net
+      USA     14 0.539  0.336  0.771 0.482   -0.006    0.185         0.586     0.989                    Use U-Net
+below pass mark: ['Ghana', 'Pakistan', 'Somalia'] | CI entirely below: ['Pakistan']
+thr below its pass mark: ['Pakistan', 'Paraguay', 'Somalia']
+clearly better: ['Ghana', 'Mekong', 'Paraguay', 'Spain'] | clearly worse: ['Bolivia']
+confident pixels worse: ['Pakistan'] | coverage range 0.92-0.99
+Bolivia +10 labels: 0.630 (0.611-0.642)
+seed 0 10 test regions model everywhere 0.665 thr everywhere 0.554 decisions 0.665
+seed 0 with Bolivia model everywhere 0.661 thr everywhere 0.577 decisions 0.673
+seed 1 10 test regions model everywhere 0.661 thr everywhere 0.554 decisions 0.661
+seed 1 with Bolivia model everywhere 0.656 thr everywhere 0.577 decisions 0.670
+seed 2 10 test regions model everywhere 0.661 thr everywhere 0.554 decisions 0.661
+seed 2 with Bolivia model everywhere 0.655 thr everywhere 0.577 decisions 0.670
+seed 3 10 test regions model everywhere 0.658 thr everywhere 0.554 decisions 0.658
+seed 3 with Bolivia model everywhere 0.654 thr everywhere 0.577 decisions 0.667
+seed 4 10 test regions model everywhere 0.646 thr everywhere 0.554 decisions 0.646
+seed 4 with Bolivia model everywhere 0.636 thr everywhere 0.577 decisions 0.657
+MEAN over runs, 10 test regions model everywhere 0.658 thr everywhere 0.554 decisions 0.658
+MEAN over runs, with Bolivia model everywhere 0.652 thr everywhere 0.577 decisions 0.667
+range flag: 5 of 103 images flagged, Bolivia flagged 0; IoU flagged 0.852 vs rest 0.593 (all seeds pooled)
